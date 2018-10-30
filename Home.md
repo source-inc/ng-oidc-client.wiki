@@ -23,5 +23,36 @@
 ### Events
 * registerEvent(event: OidcEvent, callback: (...ev: any[]) => void) - see full list of [events from oidc-client][2]
 
+## OidcActions
+**User/Identity related actions**
+* GetOidcUser
+* RemoveOidcUser
+* UserExpired
+* UserFound
+* OnUserLoading
+* UserDoneLoading
+* UserLoadingError
+
+**UserManager events from oidc-client **
+* OnUserLoaded
+* OnUserUnloaded
+* OnAccessTokenExpiring
+* OnAccessTokenExpired
+* OnSilentRenewError
+* OnUserSignedOut
+* OnSessionChanged
+
+**Signin/-out**
+* SigninPopup
+* SigninRedirect
+* SigninSilent
+* SignInError
+* SignoutPopup
+* SignoutRedirect
+* SignOutError
+
+**Errors**
+* OidcError
+
 [1]: https://github.com/IdentityModel/oidc-client-js/wiki#user
 [2]: https://github.com/IdentityModel/oidc-client-js/wiki#events
