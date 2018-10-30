@@ -33,7 +33,7 @@
 * UserDoneLoading
 * UserLoadingError
 
-**UserManager events from oidc-client **
+**UserManager events from oidc-client**
 * OnUserLoaded
 * OnUserUnloaded
 * OnAccessTokenExpiring
